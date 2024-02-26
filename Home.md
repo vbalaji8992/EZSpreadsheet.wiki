@@ -43,7 +43,7 @@ https://learn.microsoft.com/en-us/dotnet/api/documentformat.openxml.spreadsheet.
 
     worksheet.GetCell("A7")
         .SetValue("Numbers")
-        .SetStyle(new EZStyle { FillColor = EZColor.Yellow, FontColor = EZColor.Red });
+        .SetStyle(new EZStyle { FillColor = "#FFFF00", FontColor = "#FF0000" });
 
 **Insert list of integers starting from cell A8**
 
